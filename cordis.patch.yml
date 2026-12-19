@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-model-alias
+      name: dsh-model-alias
+      config: {}

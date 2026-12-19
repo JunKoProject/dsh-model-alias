@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Official model aliases",
+    "description": "A just-for-fun display-name plugin: give DeepSeek official and official-API models (deepseek-official / deepseek-account) custom display names in DSH. Nothing else changes — model ids, requests, routing, billing, context capabilities, reasoning levels, credentials and session logs stay exactly as they are. Disable the plugin to restore the official names."
+  }
+}

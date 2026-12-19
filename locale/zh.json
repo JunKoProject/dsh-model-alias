@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "官方模型别名",
+    "description": "一个只改显示名的趣味插件：给 DSH 里的 DeepSeek 官方与官方 API 模型（deepseek-official / deepseek-account）起自定义显示名。不涉及任何其他改动——模型 id、请求、路由、计费、上下文能力、推理等级、账号凭据和会话记录全部保持原样；停用插件即恢复官方名。"
+  }
+}
