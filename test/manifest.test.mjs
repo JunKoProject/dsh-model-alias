@@ -11,7 +11,7 @@ test('manifest declares this bundle, its client half and the running DSH version
   assert.equal(pkg.name, 'dsh-model-alias')
   assert.equal(pkg.type, 'module')
   assert.equal(pkg.private, undefined, 'a public release must not be marked private')
-  assert.equal(pkg.license, 'MIT')
+  assert.equal(pkg.license, 'SEE LICENSE IN LICENSE')
   assert.equal(pkg.author, 'JunKoProject')
   assert.match(pkg.description, /趣味插件/)
   assert.match(pkg.description, /不改模型 id/)

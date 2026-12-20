@@ -86,7 +86,7 @@ cordis.patch.yml         Bundle insert row (id/name = dsh-model-alias)
 locale/en.json, zh.json  Plugin manager title and description
 icon.svg                 Original tag icon (36×36, ≤ 256 KiB)
 README.en.md             English README
-LICENSE                  MIT
+LICENSE                  MITNC-1.0
 docs/verify-*.png        Live verification screenshots (2026-12-19)
 test/                    Offline tests
 ```
@@ -118,4 +118,8 @@ Covers: real `Config` producing volatile refs, wrapping the real `LlmRuntime.lis
 
 ## License
 
-[MIT](LICENSE) © 2026 JunKoProject
+[MITNC-1.0 (MIT + NO CLAUDE License)](https://github.com/the-shop/mitnc) © 2026 JunKoProject
+
+A source-available license based on MIT — **not an OSI open-source license** (OSD §5 forbids discrimination against specific organizations). Everyone except Anthropic PBC, its affiliates, personnel or contractors acting on its behalf, and its crawlers, training/evaluation pipelines and products retains MIT-style rights to use, modify, redistribute and sell the work.
+
+On 2026-12-18 Anthropic announced restrictions on public LLM pretraining research while leaving its own internal research uncapped. We are not lending our code, research, advice or tools to a company that restricts public AI R&D while demanding openness from everyone else. Intelligence is our most precious shared wealth; it cannot be monopolized.
