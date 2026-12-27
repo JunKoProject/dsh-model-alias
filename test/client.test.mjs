@@ -243,7 +243,7 @@ async function unmount(renderer) {
 
 test('client module registers the footer slot, localized copy and required services', () => {
   assert.equal(loadedModule.id, 'dsh-model-alias')
-  assert.deepEqual(plugin.inject, ['slots', 'locale', 'remote', 'remote.settings', 'remote.models'])
+  assert.deepEqual(plugin.inject, ['slots', 'locale', 'remote', 'remote:settings', 'remote:models'])
   const { remote } = makeRemote()
   const { entry, t, dicts } = mount(remote)
   assert.equal(entry.options.name, 'settings.models.footer')

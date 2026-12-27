@@ -100,6 +100,12 @@ test/                    离线测试
 3. 同一时刻，输入框底部的模型选择按钮显示名从 `DeepSeek-V4.1-Flash` 立即变成 `DeepSeek-V4.1-疾风骤雨·Ⅰ`；会话的 model-selection 上下文仍是 `deepseek-account/deepseek-flash`（原始 id 未变）。
 4. 点「恢复官方名」：行内显示「已恢复官方名」，profile 配置回到 `aliases: {}`，底部模型选择按钮立即变回 `DeepSeek-V4.1-Flash`，见 [恢复后](docs/verify-restored.png)。
 
+## DSH 0.4 兼容（2026-12-27）
+
+- `engines.dsh` 加入 `^0.4.0-rc.1`，同时保留 `^0.3.0-rc.4`。
+- 随 Cordis 关联服务键名迁移，客户端注入键从 `remote.settings` / `remote.models` 改为 `remote:settings` / `remote:models`；代码里的属性访问写法 `ctx.remote.settings` / `ctx.remote.models` 不变。
+- 在运行中的 DSH 0.4.0-rc.1 上实测：插件 `active`；`POST /api/models/catalog` 返回的 `deepseek-flash` 显示名为 `DeepSeek-V4.1-疾风骤雨·Ⅳ`、`deepseek-v4-pro` 显示名为 `DeepSeek-V4-惊涛骇浪·Ⅰ`；离线测试 40 项全过。
+
 ## 离线测试
 
 ```powershell

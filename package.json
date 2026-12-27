@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-alias",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "一个只改显示名的趣味插件：给 DSH 里 DeepSeek 官方与官方 API 模型起自定义显示名，不改模型 id、请求、计费、能力、凭据或会话记录。",
   "license": "SEE LICENSE IN LICENSE",
   "author": "JunKoProject",
@@ -24,7 +24,7 @@
   ],
   "type": "module",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",

@@ -100,6 +100,12 @@ Walked through it by hand in the running DSH 0.3.0-rc.4 window (Settings → Mod
 3. At the same time the model selector button at the composer changed immediately from `DeepSeek-V4.1-Flash` to `DeepSeek-V4.1-疾风骤雨·Ⅰ`; the session's model-selection context remained `deepseek-account/deepseek-flash` (original id unchanged).
 4. Clicking **Restore official name** showed “Official name restored”, the profile config returned to `aliases: {}`, and the model selector button changed back to `DeepSeek-V4.1-Flash` immediately; see [after restore](docs/verify-restored.png).
 
+## DSH 0.4 compatibility (2026-12-27)
+
+- `engines.dsh` now includes `^0.4.0-rc.1` while keeping `^0.3.0-rc.4`.
+- Following the Cordis associated-service key migration, the client inject keys changed from `remote.settings` / `remote.models` to `remote:settings` / `remote:models`. Property access in code (`ctx.remote.settings` / `ctx.remote.models`) is unchanged.
+- Verified on a running DSH 0.4.0-rc.1: the plugin is `active`; `POST /api/models/catalog` returns `DeepSeek-V4.1-疾风骤雨·Ⅳ` for `deepseek-flash` and `DeepSeek-V4-惊涛骇浪·Ⅰ` for `deepseek-v4-pro`; all 40 offline tests pass.
+
 ## Offline tests
 
 ```powershell

@@ -29,7 +29,7 @@ test('manifest declares this bundle, its client half and the running DSH version
   ]) {
     assert.ok(pkg.dsh.client.inject.includes(dep), `client inject includes ${dep}`)
   }
-  assert.equal(pkg.engines.dsh, '^0.3.0-rc.4')
+  assert.equal(pkg.engines.dsh, '^0.3.0-rc.4 || ^0.4.0-rc.1')
   assert.ok(pkg.dependencies['@deepseek-ai/schemastery'])
   assert.equal(pkg.exports['./client'], './client.js')
   assert.equal(pkg.exports['./icon'], './icon.svg')
